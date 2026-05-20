@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-navy-primary-50 text-navy-primary-900 antialiased min-h-screen;
+}
+
+::placeholder {
+  @apply text-navy-primary-300;
+}
